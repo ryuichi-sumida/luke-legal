@@ -1,9 +1,9 @@
 ---
-title: Luke
+title: Nosmos
 ---
-# Luke
+# Nosmos
 
-Legal documents for the Luke iPhone app, published by Ryuichi Sumida.
+Legal documents for the Nosmos iPhone app, published by Ryuichi Sumida.
 
 - [Privacy Policy](privacy/)
 - [Terms of Use](terms/)
@@ -13,4 +13,4 @@ Legal documents for the Luke iPhone app, published by Ryuichi Sumida.
 - [プライバシーポリシー](ja/privacy/)
 - [利用規約](ja/terms/)
 
-Contact: rui.sumida1@gmail.com
+Contact: support@nosmos.app
